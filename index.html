@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriHub - Agricultural Information Hub</title>
+    <meta name="description"
+        content="A comprehensive resource for farmers and agriculture enthusiasts. Find farming guides, crop details, and pest control strategies.">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container d-flex justify-content-between align-items-center py-3">
+            <a href="index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-color)">
+                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+                Agri<span>Hub</span>
+            </a>
+            <button class="mobile-menu-btn d-md-none" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links list-unstyled m-0">
+                <li><a href="index.html" class="active mx-3">Home</a></li>
+                <li><a href="guides.html" class="mx-3">Farming Guides</a></li>
+                <li><a href="crops.html" class="mx-3">Crop Details</a></li>
+                <li><a href="pest-control.html" class="mx-3">Pest Control</a></li>
+                <li><a href="contact.html" class="mx-3 text-nowrap">Contact Experts</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: url('images/hero_bg_1775371809604.png');">
+        <div class="container">
+            <div class="hero-content fade-in mx-auto">
+                <h1>Cultivate Success with Expert Knowledge</h1>
+                <p>Your comprehensive resource for modern farming practices, detailed crop information, and sustainable
+                    pest management.</p>
+                <div class="hero-buttons d-flex gap-3 justify-content-center flex-wrap">
+                    <a href="guides.html" class="btn btn-primary">Explore Guides</a>
+                    <a href="contact.html" class="btn btn-secondary text-white">Contact Experts</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Guides -->
+    <section class="py-5">
+        <div class="container">
+            <div class="section-header fade-in text-center mb-5">
+                <h2>Featured Farming Guides</h2>
+                <p>Step-by-step instructions and best practices for effective farming.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card fade-in h-100">
+                        <img src="images/crop_grains_1775371825713.png" alt="Wheat field" class="card-img">
+                        <div class="card-content">
+                            <span class="card-category">Winter Season</span>
+                            <h3 class="card-title">Sustainable Wheat Harvesting</h3>
+                            <p class="card-desc">Learn the latest techniques to maximize your winter wheat yield while
+                                maintaining soil health.</p>
+                            <a href="guides.html" class="card-link">Read Guide →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card fade-in h-100" style="transition-delay: 100ms;">
+                        <img src="images/crop_veg_1775371845222.png" alt="Fresh vegetables" class="card-img">
+                        <div class="card-content">
+                            <span class="card-category">Organic Farming</span>
+                            <h3 class="card-title">Starting an Organic Veggie Yield</h3>
+                            <p class="card-desc">Step-by-step approach to setting up a high-yield organic vegetable plot
+                                using natural fertilizers.</p>
+                            <a href="guides.html" class="card-link">Read Guide →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card fade-in h-100" style="transition-delay: 200ms;">
+                        <div class="card-img"
+                            style="background: var(--primary-light); display: flex; align-items: center; justify-content: center; color: white;">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                        </div>
+                        <div class="card-content">
+                            <span class="card-category">Water Management</span>
+                            <h3 class="card-title">Drip Irrigation Basics</h3>
+                            <p class="card-desc">Optimize your water usage with efficient drip irrigation systems
+                                suitable for any scale.</p>
+                            <a href="guides.html" class="card-link">Read Guide →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Crops -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="section-header fade-in text-center mb-5">
+                <h2>Popular Crop Profiles</h2>
+                <p>Comprehensive information on varieties, cultivation, and requirements.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-5">
+                    <div class="card fade-in h-100">
+                        <img src="images/crop_grains_1775371825713.png" alt="Wheat" class="card-img"
+                            style="height: 150px;">
+                        <div class="card-content text-center">
+                            <h3 class="card-title mb-2">Grains</h3>
+                            <p class="card-desc mb-4">Wheat, Rice, Corn</p>
+                            <a href="crops.html" class="btn btn-secondary text-white w-100 mt-auto">View Profiles</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card fade-in h-100" style="transition-delay: 100ms;">
+                        <img src="images/crop_veg_1775371845222.png" alt="Vegetables" class="card-img"
+                            style="height: 150px;">
+                        <div class="card-content text-center">
+                            <h3 class="card-title mb-2">Vegetables</h3>
+                            <p class="card-desc mb-4">Tomatoes, Carrots, Greens</p>
+                            <a href="crops.html" class="btn btn-secondary text-white w-100 mt-auto">View Profiles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content row g-4 mb-5">
+                <div class="col-lg-4">
+                    <div class="footer-col">
+                        <a href="index.html" class="footer-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                style="color: var(--primary-color)">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                            Agri<span>Hub</span>
+                        </a>
+                        <p>Empowering farmers with modern knowledge, sustainable practices, and expert advice to ensure
+                            agricultural success and growth.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg></a>
+                            <a href="#" class="social-link" aria-label="Twitter"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                    </path>
+                                </svg></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg></a>
+                            <a href="#" class="social-link" aria-label="LinkedIn"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="guides.html">Farming Guides</a></li>
+                            <li><a href="crops.html">Crop Details</a></li>
+                            <li><a href="pest-control.html">Pest Control</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="footer-col">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><a href="mailto:info@agrihub.local">info@agrihub.com</a></li>
+                            <li><a href="tel:+1800AGRIHUB">+1 800 AGRI-HUB</a></li>
+                            <li><a href="contact.html">Contact Form</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-col">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to our newsletter to receive the latest farming guides and pest control alerts.</p>
+                        <form class="newsletter-form"
+                            onsubmit="event.preventDefault(); this.innerHTML = '<p style=\'color: var(--primary-color); font-weight: bold;\'>Thank you for subscribing!</p>'">
+                            <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                            <button type="submit" class="newsletter-btn">→</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AgriHub. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

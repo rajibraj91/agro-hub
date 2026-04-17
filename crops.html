@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Details - AgriHub</title>
+    <meta name="description"
+        content="Comprehensive information on different crops including varieties, cultivation methods, and soil requirements.">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .crop-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .crop-profile {
+            display: flex;
+            gap: 2rem;
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .crop-profile img,
+        .crop-emoji-img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: var(--radius-md);
+        }
+
+        .crop-emoji-img {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 6rem;
+            flex-shrink: 0;
+        }
+
+        .crop-data {
+            flex-grow: 1;
+        }
+
+        .crop-meta {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 1.5rem 0;
+            background: var(--bg-color);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+        }
+
+        .meta-item strong {
+            display: block;
+            color: var(--primary-color);
+            margin-bottom: 0.2rem;
+        }
+
+        @media (max-width: 768px) {
+            .crop-profile {
+                flex-direction: column;
+            }
+
+            .crop-profile img,
+            .crop-emoji-img {
+                width: 100%;
+                height: 250px;
+            }
+
+            .crop-meta {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container d-flex justify-content-between align-items-center py-3">
+            <a href="index.html" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-color)">
+                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+                Agri<span>Hub</span>
+            </a>
+            <button class="mobile-menu-btn d-md-none" id="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+            <ul class="nav-links list-unstyled m-0">
+                <li><a href="index.html" class="mx-3">Home</a></li>
+                <li><a href="guides.html" class="mx-3">Farming Guides</a></li>
+                <li><a href="crops.html" class="active mx-3">Crop Details</a></li>
+                <li><a href="pest-control.html" class="mx-3">Pest Control</a></li>
+                <li><a href="contact.html" class="mx-3 text-nowrap">Contact Experts</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="page-header fade-in py-5">
+        <div class="container text-center">
+            <h1>Crop Directory</h1>
+            <p style="color: rgba(255,255,255,0.9); font-size: 1.1rem;">Cultivation methods, soil needs, and harvest
+                techniques</p>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="filters fade-in d-flex justify-content-center gap-2 flex-wrap mb-5">
+                <button class="filter-btn active" data-filter="all">All Crops</button>
+                <button class="filter-btn" data-filter="grains">Grains</button>
+                <button class="filter-btn" data-filter="vegetables">Vegetables</button>
+                <button class="filter-btn" data-filter="fruits">Fruits & Trees</button>
+                <button class="filter-btn" data-filter="cash-crops">Cash Crops</button>
+            </div>
+
+            <div class="crop-list">
+                <!-- Grains Profile -->
+                <div class="crop-profile fade-in filter-item flex-column flex-md-row gap-4 p-4 bg-white rounded shadow-sm"
+                    data-category="grains">
+                    <img src="images/crop_grains_1775371825713.png" alt="Wheat Golden Grain" class="img-fluid rounded"
+                        style="width: 300px; height: 300px; object-fit: cover;">
+                    <div class="crop-data flex-grow-1">
+                        <span class="card-category d-block mb-2 text-primary fw-bold text-uppercase small">Grains</span>
+                        <h2 class="mb-3">Winter Wheat (Triticum aestivum)</h2>
+                        <p class="text-muted mb-4">Wheat is one of the most important and consumed cereal crops
+                            globally. It's grown typically in temperate climates and represents a large portion of
+                            dietary carbohydrate consumption worldwide.</p>
+
+                        <div class="crop-meta row g-3 p-4 bg-light rounded">
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Soil Requirements</strong>
+                                    <span class="small">Well-drained loam or clay-loam. pH 6.0 - 7.0</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Cultivation Method</strong>
+                                    <span class="small">Broadcast or seed drills in autumn for winter harvest.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Harvesting Techniques</strong>
+                                    <span class="small">Combine harvester when grains are hard and dry (moisture <
+                                            14%).</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Nutritional Value</strong>
+                                    <span class="small">High in carbs, moderate protein, rich in fiber and
+                                        B-vitamins.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vegetable Profile -->
+                <div class="crop-profile fade-in filter-item flex-column flex-md-row gap-4 p-4 bg-white rounded shadow-sm"
+                    data-category="vegetables">
+                    <img src="images/crop_veg_1775371845222.png" alt="Fresh Mixed Vegetables" class="img-fluid rounded"
+                        style="width: 300px; height: 300px; object-fit: cover;">
+                    <div class="crop-data flex-grow-1">
+                        <span
+                            class="card-category d-block mb-2 text-primary fw-bold text-uppercase small">Vegetables</span>
+                        <h2 class="mb-3">Heirloom Tomatoes (Solanum lycopersicum)</h2>
+                        <p class="text-muted mb-4">Heirloom tomatoes are open-pollinated varieties known for exceptional
+                            flavor and varied appearances. They form the backbone of many summer culinary dishes and are
+                            highly profitable for direct-market farms.</p>
+
+                        <div class="crop-meta row g-3 p-4 bg-light rounded">
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Soil Requirements</strong>
+                                    <span class="small">Rich, well-draining soil with plenty of organic matter. pH 6.2 -
+                                        6.8</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Cultivation Method</strong>
+                                    <span class="small">Started indoors; transplanted after last frost. Require staking
+                                        or trellising.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Harvesting Techniques</strong>
+                                    <span class="small">Hand-picked gently when fully colored but firm. Regular
+                                        harvesting encourages continued production.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Nutritional Value</strong>
+                                    <span class="small">Excellent source of Vitamin C, Potassium, Folate, and Vitamin K.
+                                        Rich in Antioxidant Lycopene.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fruits Profile -->
+                <div class="crop-profile fade-in filter-item flex-column flex-md-row gap-4 p-4 bg-white rounded shadow-sm"
+                    data-category="fruits">
+                    <div class="crop-emoji-img d-flex align-items-center justify-content-center bg-light rounded"
+                        style="width: 300px; height: 300px; font-size: 6rem; background: #FFF3E0 !important;">🍎</div>
+                    <div class="crop-data flex-grow-1">
+                        <span class="card-category d-block mb-2 text-primary fw-bold text-uppercase small">Fruits &
+                            Trees</span>
+                        <h2 class="mb-3">Orchard Apples (Malus domestica)</h2>
+                        <p class="text-muted mb-4">Apples are incredibly popular and profitable orchard tree crops.
+                            Modern high-density planting combined with dwarfing rootstocks allows for high yields in
+                            comparatively small spaces.</p>
+
+                        <div class="crop-meta row g-3 p-4 bg-light rounded">
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Soil Requirements</strong>
+                                    <span class="small">Deep, well-drained loams. pH 6.0 - 7.0</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Cultivation Method</strong>
+                                    <span class="small">Grafting onto rootstocks; planted in rows with trellising for
+                                        support.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Harvesting Techniques</strong>
+                                    <span class="small">Hand-picked gently to avoid bruising; storage in climate
+                                        control.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Nutritional Value</strong>
+                                    <span class="small">High in dietary fiber, Vitamin C, and antioxidants.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cash Crops Profile -->
+                <div class="crop-profile fade-in filter-item flex-column flex-md-row gap-4 p-4 bg-white rounded shadow-sm"
+                    data-category="cash-crops">
+                    <div class="crop-emoji-img d-flex align-items-center justify-content-center bg-light rounded"
+                        style="width: 300px; height: 300px; font-size: 6rem; background: #E8F5E9 !important;">🌿</div>
+                    <div class="crop-data flex-grow-1">
+                        <span class="card-category d-block mb-2 text-primary fw-bold text-uppercase small">Cash
+                            Crops</span>
+                        <h2 class="mb-3">Upland Cotton (Gossypium hirsutum)</h2>
+                        <p class="text-muted mb-4">Cotton is a major cash crop grown globally for its versatile fibers.
+                            While water-intensive, technological advancements in irrigation have made cotton cultivation
+                            highly sustainable and economically viable.</p>
+
+                        <div class="crop-meta row g-3 p-4 bg-light rounded">
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Soil Requirements</strong>
+                                    <span class="small">Deep, highly moisture-retentive soils. pH 5.8 - 8.0</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Cultivation Method</strong>
+                                    <span class="small">Mechanical precision planting after soil temperatures rise above
+                                        60°F.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Harvesting Techniques</strong>
+                                    <span class="small">Machine-picked once bolls are fully dry and defoliated.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="meta-item">
+                                    <strong class="d-block text-primary mb-1">Industrial Value</strong>
+                                    <span class="small">Textiles, cottonseed oil, and livestock feed (from hull).</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content row g-4 mb-5">
+                <div class="col-lg-4">
+                    <div class="footer-col">
+                        <a href="index.html" class="footer-logo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                style="color: var(--primary-color)">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                            Agri<span>Hub</span>
+                        </a>
+                        <p>Empowering farmers with modern knowledge, sustainable practices, and expert advice to ensure
+                            agricultural success and growth.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Facebook"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg></a>
+                            <a href="#" class="social-link" aria-label="Twitter"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                    </path>
+                                </svg></a>
+                            <a href="#" class="social-link" aria-label="Instagram"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg></a>
+                            <a href="#" class="social-link" aria-label="LinkedIn"><svg width="18" height="18"
+                                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="guides.html">Farming Guides</a></li>
+                            <li><a href="crops.html">Crop Details</a></li>
+                            <li><a href="pest-control.html">Pest Control</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6">
+                    <div class="footer-col">
+                        <h4>Contact Info</h4>
+                        <ul class="footer-links">
+                            <li><a href="mailto:info@agrihub.local">info@agrihub.com</a></li>
+                            <li><a href="tel:+1800AGRIHUB">+1 800 AGRI-HUB</a></li>
+                            <li><a href="contact.html">Contact Form</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-col">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe to our newsletter to receive the latest farming guides and pest control alerts.</p>
+                        <form class="newsletter-form"
+                            onsubmit="event.preventDefault(); this.innerHTML = '<p style=\'color: var(--primary-color); font-weight: bold;\'>Thank you for subscribing!</p>'">
+                            <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                            <button type="submit" class="newsletter-btn">→</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AgriHub. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
